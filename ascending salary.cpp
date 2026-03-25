@@ -10,7 +10,7 @@ struct employee{
 int main(){
 	struct employee emp[5],temp;
 	int i,j;
-	printf("enter details of 5 employee:\n");
+	printf("Enter details of 5 employee:\n");
 	for(i=0;i<5;i++){
 		scanf("%d %d",&emp[i].id,&emp[i].salary);
 		scanf("%s",&emp[i].name);
@@ -24,6 +24,7 @@ int main(){
       }
   }
 }
+// this is changes for git hub practice
 printf("employee details in ascending order of salary: \n");
 printf("id\tname\tsalary\n");
 for (i = 0; i < 5; i++) {
